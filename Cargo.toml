@@ -1,0 +1,11 @@
+[package]
+build = "build.rs"
+name = "Iconism"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ico = "0.5.0"
+
+[build-dependencies]
+winres = "0.1"
